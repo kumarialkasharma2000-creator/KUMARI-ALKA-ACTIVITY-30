@@ -1,0 +1,32 @@
+body { font-family: Arial; margin: 0; background: #f3f3f3; }
+
+.navbar {
+    background: #fff; padding: 10px;
+    display: flex; align-items: center;
+}
+.navbar h2 { margin-right: 20px; }
+.navbar span { color: blue; }
+.navbar a { margin-right: 10px; text-decoration: none; color: #333; }
+
+.hero {
+    background-image: url('30one.jpg');
+    padding: 60px; text-align: center; color: rgba(7, 31, 245, 0.925);
+    background-size: cover; background-position: center;
+}
+.btn {
+    background: blue; color: white; padding: 8px 18px; text-decoration: none;
+    border-radius: 4px;
+}
+
+.section { padding: 25px; text-align: center; }
+.row { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+
+.box, .story { background: white; padding: 10px; width: 250px; border: 1px solid #ddd; }
+.box img, .story img { width: 100%; border-radius: 4px; }
+
+table { width: 80%; margin: auto; border-collapse: collapse; }
+table th, td { border: 1px solid #555; padding: 8px; }
+
+form input, select { width: 250px; padding: 8px; margin-top: 5px; }
+
+.footer { background: #222; color: white; padding: 8px; text-align: center; }
